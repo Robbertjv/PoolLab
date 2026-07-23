@@ -1,0 +1,19 @@
+
+
+
+=== PoolLab QuickInfo Example ===
+getQuickInfo() -> Ok
+Quick Info
+  Serial Number       : 1020076426
+  Firmware Version    : 16
+  Hardware Revision   : 2
+  OEM ID              : 1
+  Database Version    : 23
+  Measurement Count   : 13
+  Source Count        : 1
+  WiFi Valid          : 1
+  Cloud Valid         : 0
+  Cloud Account       : 
+  Device Time (UTC)   : 2026-07-23T08:17:21Z
+
+

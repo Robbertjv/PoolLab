@@ -1,0 +1,137 @@
+
+
+
+=== PoolLab FullSync Example ===
+Quick Info Summary
+  Serial Number    : 1020076426
+  Measurement Count: 13
+  Source Count     : 1
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-13T15:08:11Z
+  Value       : -1000000.0000
+  Name        : PL pH
+  Unit        : pH
+  Scenario    : pH
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-13T15:08:12Z
+  Value       : 0.0000
+  Name        : PL Chlorine Free
+  Unit        : mg/l fCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 325
+  Timestamp   : 2026-07-13T15:10:21Z
+  Value       : 0.0000
+  Name        : PL Chlorine Total
+  Unit        : mg/l tCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 323
+  Timestamp   : 2026-07-13T15:10:26Z
+  Value       : 0.0000
+  Name        : PL Chlorine Combined
+  Unit        : mg/l cCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-13T15:10:58Z
+  Value       : 0.0000
+  Name        : PL Alkalinity
+  Unit        : mg/l CaCO3
+  Scenario    : Alkalinity M
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-16T06:20:17Z
+  Value       : 7.4822
+  Name        : PL pH
+  Unit        : pH
+  Scenario    : pH
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-16T06:22:26Z
+  Value       : 0.0800
+  Name        : PL Chlorine Free
+  Unit        : mg/l fCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-22T14:23:00Z
+  Value       : 7.5144
+  Name        : PL pH
+  Unit        : pH
+  Scenario    : pH
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-22T14:25:01Z
+  Value       : 0.4200
+  Name        : PL Chlorine Free
+  Unit        : mg/l fCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 325
+  Timestamp   : 2026-07-22T14:28:15Z
+  Value       : 0.8000
+  Name        : PL Chlorine Total
+  Unit        : mg/l tCl2
+  Scenario    : Chlorine
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-22T14:29:25Z
+  Value       : 1000000.0000
+  Name        : PL Alkalinity
+  Unit        : mg/l CaCO3
+  Scenario    : Alkalinity M
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-22T14:30:07Z
+  Value       : 1000000.0000
+  Name        : PL Alkalinity
+  Unit        : mg/l CaCO3
+  Scenario    : Alkalinity M
+
+Measurement
+  Source ID   : 0
+  Parameter ID: 333
+  Timestamp   : 2026-07-22T14:32:57Z
+  Value       : 65.5905
+  Name        : PL Cyanuric Acid
+  Unit        : mg/l CYA
+  Scenario    : Cyanuric Acid
+
+downloadMeasurementsWithMetadata() -> Ok
+Measurements received     : 13
+Measurements with metadata: 13
+
+Source
+  Name : Default Source
+  Index: 0
+
+downloadSources() -> Ok
+
+

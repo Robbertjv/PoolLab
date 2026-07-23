@@ -1,0 +1,7 @@
+
+
+
+=== PoolLab DeleteMeasurements Example ===
+clearMeasurements() -> Ok
+
+

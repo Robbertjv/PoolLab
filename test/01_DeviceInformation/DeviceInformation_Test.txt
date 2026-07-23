@@ -1,0 +1,22 @@
+
+
+
+=== PoolLab DeviceInformation Example ===
+getQuickInfo() -> Ok
+Device Information
+  Serial Number       : 1020076426
+  Firmware Version    : 16
+  Hardware Revision   : 2
+  OEM ID              : 1
+  Database Version    : 23
+  Time Format         : 2
+  Date Format         : 0
+  Device Time (UTC)   : 2026-07-23T09:32:38Z
+  WiFi Valid          : 1
+  Cloud Valid         : 0
+  Measurement Count   : 13
+  Source Count        : 1
+getTimezone() -> Ok
+  Timezone            : CET-1CEST,M3.5.0,M10.5.0/3
+
+

@@ -1,0 +1,9 @@
+
+
+
+=== PoolLab BatteryVoltage Example ===
+execute(GET_BATTERY_VOLTAGE) -> Ok
+Battery Voltage: 3402 mV
+Warning: battery below recommended connection threshold (3700 mV).
+
+

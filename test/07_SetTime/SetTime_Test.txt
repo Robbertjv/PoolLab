@@ -1,0 +1,11 @@
+
+
+
+=== PoolLab SetTime Example ===
+Setting device time to UTC epoch: 1784808000
+Target UTC time: 2026-07-23T12:00:00Z
+setEpochTime() -> Ok
+getQuickInfo() -> Ok
+Device Time (UTC)   : 2026-07-23T12:00:00Z
+
+

@@ -1,0 +1,99 @@
+
+
+
+=== PoolLab DownloadMeasurements Example ===
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-13T15:08:11Z
+  Value       : -1000000.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-13T15:08:12Z
+  Value       : 0.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 325
+  Timestamp   : 2026-07-13T15:10:21Z
+  Value       : 0.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 323
+  Timestamp   : 2026-07-13T15:10:26Z
+  Value       : 0.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-13T15:10:58Z
+  Value       : 0.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-16T06:20:17Z
+  Value       : 7.4822
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-16T06:22:26Z
+  Value       : 0.0800
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 341
+  Timestamp   : 2026-07-22T14:23:00Z
+  Value       : 7.5144
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 321
+  Timestamp   : 2026-07-22T14:25:01Z
+  Value       : 0.4200
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 325
+  Timestamp   : 2026-07-22T14:28:15Z
+  Value       : 0.8000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-22T14:29:25Z
+  Value       : 1000000.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 313
+  Timestamp   : 2026-07-22T14:30:07Z
+  Value       : 1000000.0000
+
+Measurement
+  Source ID   : 0
+  Status      : 0
+  Parameter ID: 333
+  Timestamp   : 2026-07-22T14:32:57Z
+  Value       : 65.5905
+
+downloadMeasurementsFromDevice() -> Ok
+Measurements received: 13
+
+

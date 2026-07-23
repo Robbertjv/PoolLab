@@ -1,0 +1,12 @@
+
+
+
+=== PoolLab Diagnostic: TransportDiagnostics ===
+begin() -> Ok
+scanForDevice() -> Ok
+Name   : PoolLab2
+Address: 60:44:7a:39:44:dc
+RSSI   : -40
+connect() -> Ok
+
+

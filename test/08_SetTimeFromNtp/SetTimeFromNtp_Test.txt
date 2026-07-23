@@ -1,0 +1,29 @@
+
+
+
+
+=== PoolLab SetTimeFromNtp Example ===
+Starting WiFiManager...
+*wm:AutoConnect 
+*wm:Connecting to SAVED AP: Automation
+*wm:connectTimeout not set, ESP waitForConnectResult... 
+*wm:AutoConnect: SUCCESS 
+*wm:STA IP Address: 192.168.30.40
+WiFi connected.
+IP address: 192.168.30.40
+Waiting for NTP time sync...
+.....
+NTP Epoch: 1784806299
+NTP UTC  : 2026-07-23T11:31:39Z
+
+Current PoolLab time before update:
+getQuickInfo() -> Ok
+PoolLab Device Time (UTC): 2026-07-23T12:13:18Z
+setEpochTime() -> Ok
+setTimezone() -> Ok
+
+PoolLab time after update:
+getQuickInfo() -> Ok
+PoolLab Device Time (UTC): 2026-07-23T11:31:39Z
+
+
