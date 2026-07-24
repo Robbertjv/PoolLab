@@ -44,7 +44,7 @@ struct PoolLabStatus
 
     // Optional future status fields.
     bool batteryVoltageAvailable = false;
-    uint16_t batteryMillivolts = 0;
+    uint32_t batteryMillivolts = 0;
 
     void clear()
     {
